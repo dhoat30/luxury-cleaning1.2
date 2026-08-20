@@ -45,7 +45,7 @@ export default function Contact({ pageData }) {
 
   return (
     <>
-      <section className={styles.section}>
+      <section id="contact" className={styles.section}>
         <Container maxWidth="xl" className={styles.container}>
           <div className={styles.content}>
             <p className={styles.eyebrow}>CONTACT LUXURY CLEANING</p>
@@ -98,7 +98,7 @@ export default function Contact({ pageData }) {
         </Container>
       </section>
 
-      <ServiceAreaMap />
+      <ServiceAreaMap htmlId="service-area" />
     </>
   );
 }

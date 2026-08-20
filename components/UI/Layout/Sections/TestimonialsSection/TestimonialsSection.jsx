@@ -5,12 +5,13 @@ import { testimonialData } from "@/utlis/testimonialData";
 import styles from "./TestimonialsSection.module.scss";
 
 export default function TestimonialsSection({
+  htmlId,
   eyebrow = "Trusted locally",
   headline = "What clients notice after the clean.",
   testimonials = testimonialData,
 }) {
   return (
-    <section className={styles.section}>
+    <section id={htmlId} className={styles.section}>
       <Container maxWidth="xl">
         <div className={styles.header}>
           <p>{eyebrow}</p>

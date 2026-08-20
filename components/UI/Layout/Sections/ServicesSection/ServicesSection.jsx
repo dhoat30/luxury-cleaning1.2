@@ -6,7 +6,7 @@ import Typography from "@mui/material/Typography";
 import Link from "next/link";
 import styles from "./ServicesSection.module.scss";
 
-export default function ServicesSection({ title, subtitle, cards }) {
+export default function ServicesSection({ htmlId, title, subtitle, cards }) {
   if (!cards) return null;
 
   const cardsJSX = cards.map((card, index) => {
@@ -53,7 +53,7 @@ export default function ServicesSection({ title, subtitle, cards }) {
     );
   });
   return (
-    <section id="our-services" className={styles.section}>
+    <section id={htmlId || "our-services"} className={styles.section}>
       <Container maxWidth="xl" className={styles.container}>
         <CenterAlignHeadings title={title} subtitle={subtitle} />
       </Container>

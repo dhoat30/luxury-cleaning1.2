@@ -14,12 +14,58 @@ import TestimonialsSection from "./Sections/TestimonialsSection/TestimonialsSect
 import FrequencyOptionsSection from "./Sections/FrequencyOptionsSection/FrequencyOptionsSection";
 import FaqSection from "./Sections/FaqSection/FaqSection";
 import UspStripSection from "./Sections/UspStripSection/UspStripSection";
-export default function Layout({ sections }) {
+
+const sectionIdMap = {
+  hero: "hero",
+  usp_strip: "trust-strip",
+  zigzag_cards: "who-we-serve",
+  row: "row",
+  services: "services",
+  process: "process",
+  video_section: "video",
+  video: "video",
+  problem_section: "problem",
+  problem: "problem",
+  solution_bento: "solution",
+  guarantee_band: "guarantee",
+  testimonials: "testimonials",
+  frequency_options: "frequency-options",
+  faq: "faq",
+};
+
+const slugify = (value) =>
+  String(value || "")
+    .trim()
+    .toLowerCase()
+    .replace(/[_\s]+/g, "-")
+    .replace(/[^a-z0-9-]/g, "")
+    .replace(/-+/g, "-")
+    .replace(/^-|-$/g, "");
+
+export default function Layout({ sections = [] }) {
+  const usedIds = {};
+  const getSectionHtmlId = (section, index) => {
+    const baseId =
+      section.html_id ||
+      section.id ||
+      sectionIdMap[section.acf_fc_layout] ||
+      section.acf_fc_layout ||
+      `section-${index + 1}`;
+    const id = slugify(baseId) || `section-${index + 1}`;
+
+    usedIds[id] = (usedIds[id] || 0) + 1;
+
+    return usedIds[id] === 1 ? id : `${id}-${usedIds[id]}`;
+  };
+
   const sectionsJSX = sections.map((section, index) => {
+    const htmlId = getSectionHtmlId(section, index);
+
     if (section.acf_fc_layout === "hero") {
       return (
         <HeroSection
           key={index}
+          htmlId={htmlId}
           eyebrow={section.eyebrow}
           title={section.title}
           headlineVariants={section.headline_variants}
@@ -34,12 +80,13 @@ export default function Layout({ sections }) {
       );
     }
     if (section.acf_fc_layout === "usp_strip") {
-      return <UspStripSection key={index} items={section.items} />;
+      return <UspStripSection key={index} htmlId={htmlId} items={section.items} />;
     }
     if (section.acf_fc_layout === "zigzag_cards") {
       return (
         <ZigZagCardsSection
           key={index}
+          htmlId={htmlId}
           title={section.title}
           subtitle={section.subtitle}
           cards={section.cards}
@@ -50,6 +97,7 @@ export default function Layout({ sections }) {
       return (
         <RowSection
           key={index}
+          htmlId={htmlId}
           title={section.title}
           subtitle={section.subtitle}
           description={section.description}
@@ -63,6 +111,7 @@ export default function Layout({ sections }) {
       return (
         <ServicesSection
           key={index}
+          htmlId={htmlId}
           title={section.title}
           subtitle={section.subtitle}
           description={section.description}
@@ -74,6 +123,7 @@ export default function Layout({ sections }) {
       return (
         <ProcessSection
           key={index}
+          htmlId={htmlId}
           eyebrow={section.eyebrow}
           headline={section.headline}
           title={section.title}
@@ -91,6 +141,7 @@ export default function Layout({ sections }) {
       return (
         <VideoSection
           key={index}
+          htmlId={htmlId}
           videoID={section.video_id || section.youtube_id}
           placeholderImage={section.placeholder_image}
           eyebrow={section.eyebrow}
@@ -106,6 +157,7 @@ export default function Layout({ sections }) {
       return (
         <ProblemSection
           key={index}
+          htmlId={htmlId}
           headline={section.headline}
           points={section.points}
           closing={section.closing}
@@ -117,6 +169,7 @@ export default function Layout({ sections }) {
       return (
         <SolutionBentoSection
           key={index}
+          htmlId={htmlId}
           eyebrow={section.eyebrow}
           headline={section.headline}
           tiles={section.tiles}
@@ -127,6 +180,7 @@ export default function Layout({ sections }) {
       return (
         <GuaranteeBand
           key={index}
+          htmlId={htmlId}
           badge={section.badge}
             image={section.image}
           eyebrow={section.eyebrow}
@@ -142,6 +196,7 @@ export default function Layout({ sections }) {
       return (
         <TestimonialsSection
           key={index}
+          htmlId={htmlId}
           eyebrow={section.eyebrow}
           headline={section.headline}
           testimonials={section.testimonials}
@@ -152,6 +207,7 @@ export default function Layout({ sections }) {
       return (
         <FrequencyOptionsSection
           key={index}
+          htmlId={htmlId}
           eyebrow={section.eyebrow}
           headline={section.headline}
           intro={section.intro}
@@ -164,6 +220,7 @@ export default function Layout({ sections }) {
       return (
         <FaqSection
           key={index}
+          htmlId={htmlId}
           eyebrow={section.eyebrow}
           headline={section.headline}
           faqs={section.faqs}

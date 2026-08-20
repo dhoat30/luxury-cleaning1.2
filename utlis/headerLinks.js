@@ -6,11 +6,7 @@ export const headerLinks = [
         label: "Home",
         url: "/"
     },
-    {
-        id: 7,
-        label: "About Us",
-        url: "/about-us"
-    },
+ 
        {
         id: 2,
         label: "Regular Cleaning ",
@@ -26,7 +22,11 @@ export const headerLinks = [
         label: "Gallery",
         url: "/gallery"
     },
- 
+    {
+        id: 7,
+        label: "About Us",
+        url: "/about-us"
+    },
     {
         id: 6,
         label: "Get a Quote",

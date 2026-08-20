@@ -108,7 +108,7 @@ export default function AboutUsPage() {
     <>
       <Header showBackgroundColor={1} />
       <main className={styles.page}>
-        <section className={styles.hero}>
+        <section id="hero" className={styles.hero}>
           <Container maxWidth="xl" className={styles.heroContainer}>
             <div className={styles.heroContent}>
               <p className={styles.eyebrow}>{heroSection.eyebrow}</p>
@@ -126,7 +126,7 @@ export default function AboutUsPage() {
           </Container>
         </section>
 
-        <section className={styles.story}>
+        <section id="story" className={styles.story}>
           <Container maxWidth="xl" className={styles.storyContainer}>
             <div className={styles.storyImage}>
               <Image
@@ -148,7 +148,7 @@ export default function AboutUsPage() {
           </Container>
         </section>
 
-        <section className={styles.values}>
+        <section id="values" className={styles.values}>
           <Container maxWidth="xl" className={styles.valuesContainer}>
             <div className={styles.valuesHeader}>
               <p className={styles.sectionLabel}>Our standard</p>
@@ -167,7 +167,7 @@ export default function AboutUsPage() {
           </Container>
         </section>
 
-        <section className={styles.cta}>
+        <section id="cta" className={styles.cta}>
           <Container maxWidth="lg" className={styles.ctaContainer}>
             <p className={styles.sectionLabel}>Ready when you are</p>
             <h2>{ctaSection.headline}</h2>

@@ -5,6 +5,7 @@ import Video from "../../../Video/Video";
 import styles from "./VideoSection.module.scss";
 
 export default function VideoSection({
+  htmlId,
   videoID,
   placeholderImage,
   eyebrow, 
@@ -12,7 +13,7 @@ export default function VideoSection({
   description 
 }) {
   return (
-    <section className={styles.section}>
+    <section id={htmlId} className={styles.section}>
       <Container maxWidth="xl" className={styles.container}>
         {(eyebrow || title || description) && (
           <div className={styles.heading}>

@@ -11,7 +11,7 @@ export default function ThankYou({
   description = "We have received your information and we will get back you soon.",
 }) {
   return (
-    <section className={styles.section}>
+    <section id="thank-you" className={styles.section}>
       <Container maxWidth="sm" className={styles.container}>
         <div className={styles.imageContainer}>
           <div   className={`${styles.imageWrapper} image-wrapper`}>

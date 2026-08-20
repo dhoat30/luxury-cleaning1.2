@@ -79,9 +79,14 @@ const layoutDefaults = {
   },
 };
 
-export default function SolutionBentoSection({ eyebrow, headline, tiles = [] }) {
+export default function SolutionBentoSection({
+  htmlId,
+  eyebrow,
+  headline,
+  tiles = [],
+}) {
   return (
-    <section className={styles.section}>
+    <section id={htmlId} className={styles.section}>
       <Container maxWidth="xl" className={styles.container}>
         <div className={styles.heading}>
           {eyebrow && (

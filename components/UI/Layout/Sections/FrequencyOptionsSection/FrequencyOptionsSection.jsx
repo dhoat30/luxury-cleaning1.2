@@ -4,6 +4,7 @@ import Container from "@mui/material/Container";
 import styles from "./FrequencyOptionsSection.module.scss";
 
 export default function FrequencyOptionsSection({
+  htmlId,
   eyebrow,
   headline,
   intro,
@@ -11,7 +12,7 @@ export default function FrequencyOptionsSection({
   note,
 }) {
   return (
-    <section className={styles.section}>
+    <section id={htmlId} className={styles.section}>
       <Container maxWidth="xl" className={styles.container}>
         <div className={styles.heading}>
           {eyebrow && <p className={styles.eyebrow}>{eyebrow}</p>}

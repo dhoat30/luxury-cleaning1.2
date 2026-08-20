@@ -31,7 +31,7 @@ const quickLinks = [
 
 export default function NotFoundPage({ phoneDisplay, phoneHref }) {
   return (
-    <section className={styles.section}>
+    <section id="not-found" className={styles.section}>
       <Container maxWidth="xl" className={styles.container}>
         <div className={styles.content}>
           <p className={styles.eyebrow}>404 · Page not found</p>

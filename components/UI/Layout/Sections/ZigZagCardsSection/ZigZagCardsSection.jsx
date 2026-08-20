@@ -6,7 +6,7 @@ import Typography from "@mui/material/Typography";
 import Link from "next/link";
 import styles from "./ZigZagCardsSection.module.scss";
 
-export default function ZigZagCardsSection({ title, subtitle, cards }) {
+export default function ZigZagCardsSection({ htmlId, title, subtitle, cards }) {
   if (!cards) return null;
 
   const cardsJSX = cards.map((card, index) => {
@@ -45,7 +45,7 @@ export default function ZigZagCardsSection({ title, subtitle, cards }) {
     );
   });
   return (
-    <section id="who-we-serve" className={styles.section}>
+    <section id={htmlId || "who-we-serve"} className={styles.section}>
       <Container maxWidth="xl" className={styles.container}>
         <CenterAlignHeadings title={title} subtitle={subtitle} />
         <div className={styles.cardsWrapper}>{cardsJSX}</div>

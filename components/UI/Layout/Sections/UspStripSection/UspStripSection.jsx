@@ -33,11 +33,15 @@ const renderIcon = (icon) => {
   return <Icon aria-hidden="true" />;
 };
 
-export default function UspStripSection({ items = [] }) {
+export default function UspStripSection({ htmlId, items = [] }) {
   if (!items.length) return null;
 
   return (
-    <section className={styles.section} aria-label="Why choose Luxury Cleaning">
+    <section
+      id={htmlId}
+      className={styles.section}
+      aria-label="Why choose Luxury Cleaning"
+    >
       <Container maxWidth="xl" className={styles.container}>
         {items.map((item) => (
           <article className={styles.item} key={item.title}>

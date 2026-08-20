@@ -37,7 +37,7 @@ export default function GalleryPage() {
     <>
       <Header showBackgroundColor={1} />
       <main className={styles.page}>
-        <section className={styles.hero}>
+        <section id="hero" className={styles.hero}>
           <Container maxWidth="xl">
             <div className={styles.intro}>
               <p className={styles.eyebrow}>Gallery · Tauranga homes</p>
@@ -50,7 +50,11 @@ export default function GalleryPage() {
           </Container>
         </section>
 
-        <section className={styles.gallerySection} aria-label="Cleaning gallery">
+        <section
+          id="gallery"
+          className={styles.gallerySection}
+          aria-label="Cleaning gallery"
+        >
           <Container maxWidth="xl">
             <GalleryLightbox images={galleryImages} />
           </Container>

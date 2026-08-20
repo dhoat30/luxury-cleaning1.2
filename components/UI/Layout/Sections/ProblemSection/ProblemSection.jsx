@@ -7,13 +7,14 @@ import Link from "next/link";
 import styles from "./ProblemSection.module.scss";
 
 export default function ProblemSection({
+  htmlId,
   headline,
   points = [],
   closing,
   primaryCta,
 }) {
   return (
-    <section className={styles.section}>
+    <section id={htmlId} className={styles.section}>
       <Container maxWidth="lg" className={styles.container}>
     
 

@@ -4,9 +4,9 @@ import Container from "@mui/material/Container";
 import ExpandMoreRoundedIcon from "@mui/icons-material/ExpandMoreRounded";
 import styles from "./FaqSection.module.scss";
 
-export default function FaqSection({ eyebrow, headline, faqs = [] }) {
+export default function FaqSection({ htmlId, eyebrow, headline, faqs = [] }) {
   return (
-    <section className={styles.section}>
+    <section id={htmlId} className={styles.section}>
       <Container maxWidth="lg" className={styles.container}>
         <div className={styles.heading}>
           {eyebrow && <p className={styles.eyebrow}>{eyebrow}</p>}

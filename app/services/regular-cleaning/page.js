@@ -1,6 +1,7 @@
 import Footer from "@/components/UI/Footer/Footer";
 import Header from "@/components/UI/Header/Header";
 import Layout from "@/components/UI/Layout/Layout";
+import ServiceAreaMap from "@/components/UI/ServiceAreaMap/ServiceAreaMap";
 import { uspStripData } from "@/utlis/uspStripData";
 
 export const metadata = {
@@ -312,6 +313,7 @@ export default function RegularCleaningRoute() {
       <Header />
       <main>
         <Layout sections={regularCleaningSections} />
+        <ServiceAreaMap/> 
       </main>
       <Footer showCTA={false} />
     </>

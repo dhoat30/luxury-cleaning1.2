@@ -101,7 +101,7 @@ export default function SpringCleaningQuotePage() {
     <>
       <Header showBackgroundColor={1} />
       <main className={styles.page}>
-        <section className={styles.hero}>
+        <section id="quote" className={styles.hero}>
           <Container maxWidth="xl" className={styles.container}>
             {quoteContent && (
               <div className={styles.content}>
@@ -165,7 +165,7 @@ export default function SpringCleaningQuotePage() {
         </section>
 
 
-        <section className={styles.testimonials}>
+        <section id="testimonials" className={styles.testimonials}>
           <Container maxWidth="xl">
             <div className={styles.testimonialHeader}>
               <p>Trusted locally</p>
@@ -188,7 +188,7 @@ export default function SpringCleaningQuotePage() {
           </Container>
         </section>
 
-        <section className={styles.photoProofSection}>
+        <section id="gallery-preview" className={styles.photoProofSection}>
           <Container maxWidth="xl">
             <div className={styles.photoHeader}>
               <p>Real Tauranga homes</p>

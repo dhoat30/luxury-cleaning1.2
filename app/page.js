@@ -11,6 +11,7 @@ import { uspStripData } from "@/utlis/uspStripData";
 import Image from "next/image";
 import Link from "next/link";
 import styles from "./HomePage.module.scss";
+import ServiceAreaMap from "@/components/UI/ServiceAreaMap/ServiceAreaMap";
 
 export const metadata = {
   title: "Luxury Cleaning Tauranga | Premium Home Cleaning",
@@ -169,6 +170,7 @@ export default function Home() {
       <Header />
       <main className={styles.page}>
         <HeroSection
+          htmlId="hero"
           eyebrow={hero.eyebrow}
           title={hero.headline}
           headlineVariants={hero.headline_variants}
@@ -183,7 +185,7 @@ export default function Home() {
           }}
         />
 
-        <UspStripSection items={uspStrip.items} />
+        <UspStripSection htmlId="trust-strip" items={uspStrip.items} />
 
         <section id="services" className={styles.servicesFork}>
           <Container maxWidth="xl" className={styles.servicesContainer}>
@@ -231,7 +233,7 @@ export default function Home() {
 
         
 
-        <section className={styles.aboutTeaser}>
+        <section id="about" className={styles.aboutTeaser}>
           <Container maxWidth="xl" className={styles.aboutContainer}>
             <div className={styles.aboutPhoto}>
               <Image
@@ -257,7 +259,7 @@ export default function Home() {
           </Container>
         </section>
 
-        <section className={styles.galleryTeaser}>
+        <section id="gallery" className={styles.galleryTeaser}>
           <Container maxWidth="xl" className={styles.galleryContainer}>
             <div className={styles.galleryHeader}>
               <div>
@@ -284,8 +286,8 @@ export default function Home() {
             </div>
           </Container>
         </section>
-
-        <section className={styles.finalCta}>
+              <ServiceAreaMap/> 
+        <section id="final-cta" className={styles.finalCta}>
           <Container maxWidth="lg" className={styles.finalCtaContainer}>
             <h2>{finalCta.headline}</h2>
             <p>{finalCta.body}</p>

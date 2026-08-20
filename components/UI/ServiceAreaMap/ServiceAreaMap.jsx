@@ -15,6 +15,7 @@ const createPinIcon = (Leaflet, isActive = false) =>
   });
 
 export default function ServiceAreaMap({
+  htmlId = "service-area",
   areas = defaultServiceAreas,
   eyebrow = "SERVICE AREA",
   headline = "Cleaning across Tauranga, the Mount, Papamoa and the western Bay.",
@@ -112,7 +113,7 @@ export default function ServiceAreaMap({
   if (!areas.length) return null;
 
   return (
-    <section className={styles.serviceArea}>
+    <section id={htmlId} className={styles.serviceArea}>
       <Container maxWidth="xl" className={styles.serviceAreaContainer}>
         <div className={styles.serviceAreaContent}>
           {eyebrow && <p className={styles.eyebrow}>{eyebrow}</p>}

@@ -14,7 +14,7 @@ const WebsiteInquiryLongForm = dynamic(() =>
 export default function GetQuotePage2({ title, description }) {
   return (
     <>
-      <section className={styles.section}>
+      <section id="quote" className={styles.section}>
         <Container maxWidth="xl" className={`${styles.container} row`}>
           <div className={styles.contentWrapper}>
             <Typography variant="h3" component="h1">

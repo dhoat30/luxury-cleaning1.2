@@ -7,6 +7,7 @@ import { darkSurfaceTheme } from "@/utlis/themeSettings";
 import styles from "./ProcessSection.module.scss";
 
 export default function ProcessSection({
+  htmlId,
   eyebrow,
   headline,
   title,
@@ -26,7 +27,7 @@ export default function ProcessSection({
   if (!items?.length) return null;
 
   return (
-    <section className={styles.section}>
+    <section id={htmlId} className={styles.section}>
       <Container maxWidth="xl" className={styles.container}>
         <div className={styles.heading}>
           {eyebrow && (

@@ -5,12 +5,21 @@ import Image from "next/image";
 import { Container } from "@mui/material";
 import styles from "./USP.module.scss";
 
-export default function USP({ data, showTitle = false, marginTop = 0 }) {
+export default function USP({
+  data,
+  htmlId = "usp",
+  showTitle = false,
+  marginTop = 0,
+}) {
   const { section_title, description, cards } = data;
   const marginTopCalc = marginTop ? "70px" : "0";
   if (!cards.length) return null;
   return (
-    <section className={styles.section} style={{ marginTop: marginTopCalc }}>
+    <section
+      id={htmlId}
+      className={styles.section}
+      style={{ marginTop: marginTopCalc }}
+    >
       <Container maxWidth="xl">
         {showTitle && (
           <div className={styles.titleWrapper}>

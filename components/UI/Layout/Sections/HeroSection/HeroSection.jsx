@@ -10,6 +10,7 @@ import { darkSurfaceTheme } from "@/utlis/themeSettings";
 import styles from "./HeroSection.module.scss";
 
 export default function HeroSection({
+  htmlId,
   eyebrow,
   title,
   headlineVariants,
@@ -24,7 +25,7 @@ export default function HeroSection({
   const headline = headlineVariants?.[headlineVariant] || title;
 
   return (
-    <section className={styles.hero}>
+    <section id={htmlId} className={styles.hero}>
       <Container maxWidth="xl" className={styles.container}>
         <div className={styles.content}>
           {eyebrow && (

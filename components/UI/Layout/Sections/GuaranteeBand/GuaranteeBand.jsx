@@ -10,6 +10,7 @@ import { darkSurfaceTheme } from "@/utlis/themeSettings";
 import styles from "./GuaranteeBand.module.scss";
 
 export default function GuaranteeBand({
+  htmlId,
   badge,
   image, 
   eyebrow,
@@ -20,7 +21,7 @@ export default function GuaranteeBand({
   primaryCta,
 }) {
   return (
-    <section className={styles.section}>
+    <section id={htmlId} className={styles.section}>
       <Container maxWidth="xl" >
         <div className={styles.container}>
         {image?.src && (

@@ -6,6 +6,7 @@ import Link from "next/link";
 import Container from "@mui/material/Container";
 import styles from "./RowSection.module.scss";
 export default function RowSection({
+  htmlId,
   title,
   subtitle,
   description,
@@ -16,7 +17,7 @@ export default function RowSection({
   const imgPadding = (image.height / image.width) * 100;
   const contentAlignment = imageAlignment === "left" ? "2 / 3" : "1 / 2";
   return (
-    <section className={styles.section}>
+    <section id={htmlId} className={styles.section}>
       <Container maxWidth="xl">
         <div className={styles.wrapper}>
           <div

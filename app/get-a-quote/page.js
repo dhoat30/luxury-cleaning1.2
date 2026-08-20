@@ -107,7 +107,7 @@ export default function GetQuotePage() {
     <>
       <Header showBackgroundColor={1} />
       <main className={styles.page}>
-        <section className={styles.hero}>
+        <section id="quote" className={styles.hero}>
           <Container maxWidth="xl" className={styles.container}>
             <div className={styles.content}>
               <p className={styles.eyebrow}>{quoteContent.eyebrow}</p>
@@ -155,7 +155,7 @@ export default function GetQuotePage() {
           </Container>
         </section>
 
-        <section className={styles.testimonials}>
+        <section id="testimonials" className={styles.testimonials}>
           <Container maxWidth="xl">
             <div className={styles.testimonialHeader}>
               <p>Trusted locally</p>
@@ -178,7 +178,7 @@ export default function GetQuotePage() {
           </Container>
         </section>
 
-        <section className={styles.photoProofSection}>
+        <section id="gallery-preview" className={styles.photoProofSection}>
           <Container maxWidth="xl">
             <div className={styles.photoHeader}>
               <p>Real Tauranga homes</p>
