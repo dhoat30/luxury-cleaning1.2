@@ -1,5 +1,6 @@
 import InternalFeedbackForm from "@/components/Pages/ClientFeedback/InternalFeedbackForm";
 import styles from "../ClientFeedbackPage.module.scss";
+import { formatAddress, formatJobDate } from "@/utlis/clientFeedback";
 
 export const metadata = {
   title: "Private Feedback | Luxury Cleaning",
@@ -10,28 +11,10 @@ export const metadata = {
   },
 };
 
-const formatJobDate = (value) => {
-  if (!value) {
-    return "your recent clean";
-  }
-
-  const parsedDate = new Date(value);
-
-  if (Number.isNaN(parsedDate.getTime())) {
-    return value;
-  }
-
-  return new Intl.DateTimeFormat("en-NZ", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  }).format(parsedDate);
-};
-
 export default async function ClientFeedbackPrivatePage({ searchParams }) {
   const params = await searchParams;
   const firstName = params?.firstName || params?.name || "there";
-  const address = params?.address || "your home";
+  const address = formatAddress(params?.address || "");
   const rawJobDate = params?.jobDate || params?.date || "";
   const jobDate = formatJobDate(rawJobDate);
 
@@ -42,7 +25,7 @@ export default async function ClientFeedbackPrivatePage({ searchParams }) {
         <h1>Thanks for telling us.</h1>
         <p className={styles.intro}>
           Hi {firstName}, we&apos;re sorry your clean at {address} on {jobDate}
-          didn't feel right.
+          didn&apos;t feel right.
         </p>
         <p className={styles.prompt}>
           Please share what happened below so our team can review it and follow

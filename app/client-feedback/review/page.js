@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import styles from "../ClientFeedbackPage.module.scss";
+import { formatAddress, formatJobDate } from "@/utlis/clientFeedback";
 
 export const metadata = {
   title: "Leave a Review | Luxury Cleaning",
@@ -11,28 +12,10 @@ export const metadata = {
   },
 };
 
-const formatJobDate = (value) => {
-  if (!value) {
-    return "your recent clean";
-  }
-
-  const parsedDate = new Date(value);
-
-  if (Number.isNaN(parsedDate.getTime())) {
-    return value;
-  }
-
-  return new Intl.DateTimeFormat("en-NZ", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  }).format(parsedDate);
-};
-
 export default async function ClientFeedbackReviewPage({ searchParams }) {
   const params = await searchParams;
   const firstName = params?.firstName || params?.name || "there";
-  const address = params?.address || "your home";
+  const address = formatAddress(params?.address || "");
   const jobDate = formatJobDate(params?.jobDate || params?.date);
   const googleReviewUrl =
     process.env.GOOGLE_REVIEW_URL || process.env.NEXT_PUBLIC_GOOGLE_REVIEW_URL;
