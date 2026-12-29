@@ -2,6 +2,8 @@ import Footer from "@/components/UI/Footer/Footer";
 import Header from "@/components/UI/Header/Header";
 import Layout from "@/components/UI/Layout/Layout";
 import ServiceAreaMap from "@/components/UI/ServiceAreaMap/ServiceAreaMap";
+import { getGoogleReviews } from "@/utlis/googleReviews";
+import { serviceComparison } from "@/utlis/serviceComparison";
 import { uspStripData } from "@/utlis/uspStripData";
 
 export const metadata = {
@@ -213,6 +215,7 @@ const regularCleaningSections = [
     ],
     note: "Every regular clean covers kitchens, bathrooms, living areas and bedrooms — dusted, wiped, vacuumed and mopped, top to bottom. Add extras like interior windows or inside the oven any time.",
   },
+  serviceComparison,
   {
     acf_fc_layout: "process",
     eyebrow: "HOW IT WORKS",
@@ -236,13 +239,14 @@ const regularCleaningSections = [
     ],
     primary_cta: {
       label: "Get My Fixed-Price Quote",
-      url: "/services/spring-cleaning/get-a-quote",
+      url: "/get-a-quote",
     },
   },
   {
     acf_fc_layout: "testimonials",
     eyebrow: "Trusted locally",
     headline: "What clients notice after the clean.",
+    reviews: getGoogleReviews(6),
   },
 
   {

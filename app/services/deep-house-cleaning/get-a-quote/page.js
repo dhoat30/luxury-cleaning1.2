@@ -1,26 +1,27 @@
 import Footer from "@/components/UI/Footer/Footer";
 import Header from "@/components/UI/Header/Header";
+import TestimonialsSection from "@/components/UI/Layout/Sections/TestimonialsSection/TestimonialsSection";
 import CheckCircleOutlineIcon from "@mui/icons-material/CheckCircleOutline";
 import Container from "@mui/material/Container";
 import { getGalleryImages } from "@/utlis/galleryImages";
-import { testimonialData } from "@/utlis/testimonialData";
+import { getGoogleReviews } from "@/utlis/googleReviews";
 import QuotePhotoGrid from "./QuotePhotoGrid";
 import SpringCleaningQuoteForm from "./SpringCleaningQuoteForm";
 import styles from "./SpringCleaningQuotePage.module.scss";
 
 export const metadata = {
-  title: "Spring Cleaning Quote Tauranga | Fixed-Price Deep Clean",
+  title: "Deep House Cleaning Quote Tauranga | Fixed Price",
   description:
-    "Request a fixed-price spring cleaning quote for your Tauranga or Bay of Plenty home. Free home visit, completed checklist, and money-back guarantee.",
+    "Request a fixed-price deep house cleaning quote for your Tauranga or Bay of Plenty home. Free home visit, completed checklist, and money-back guarantee.",
   metadataBase: new URL("https://luxurycleaning.nz"),
   alternates: {
-    canonical: "https://luxurycleaning.nz/services/spring-cleaning/get-a-quote",
+    canonical: "https://luxurycleaning.nz/services/deep-house-cleaning/get-a-quote",
   },
   openGraph: {
-    title: "Spring Cleaning Quote Tauranga | Fixed-Price Deep Clean",
+    title: "Deep House Cleaning Quote Tauranga | Fixed Price",
     description:
-      "Get a fixed-price spring cleaning quote from Luxury Cleaning's insured Tauranga team.",
-    url: "https://luxurycleaning.nz/services/spring-cleaning/get-a-quote",
+      "Get a fixed-price deep house cleaning quote from Luxury Cleaning's insured Tauranga team.",
+    url: "https://luxurycleaning.nz/services/deep-house-cleaning/get-a-quote",
     siteName: "Luxury Cleaning",
     images: [
       {
@@ -36,10 +37,10 @@ export const metadata = {
 const quotePageSections = [
   {
     acf_fc_layout: "quote_content",
-    eyebrow: "SPRING CLEANING QUOTE · TAURANGA",
-    headline: "Get your <strong>fixed-price</strong> spring cleaning quote in Tauranga",
+    eyebrow: "DEEP HOUSE CLEANING QUOTE · TAURANGA",
+    headline: "Get your <strong>fixed-price</strong> deep house cleaning quote in Tauranga",
     subhead:
-      "Tell us a little about your home and we'll arrange your free home visit. You'll receive one clear price — no surprises, no obligation.",
+      "A one-off, top-to-bottom clean of your whole home, also known as a spring clean. Tell us a little about your home and we'll arrange your free home visit. You'll receive one clear price — no surprises, no obligation.",
   
     trust_items: [
       "Fixed-price quote before we start",
@@ -90,7 +91,7 @@ const quoteForm = quotePageSections.find(
 );
 const quotePhotos = getGalleryImages({ limit: 12, startsWith: "IMG_" });
 
-export default function SpringCleaningQuotePage() {
+export default function DeepHouseCleaningQuotePage() {
   const phoneDisplay =
     process.env.PHONE || quoteContent?.call_prompt?.phone_display;
   const phoneHref = phoneDisplay
@@ -165,28 +166,11 @@ export default function SpringCleaningQuotePage() {
         </section>
 
 
-        <section id="testimonials" className={styles.testimonials}>
-          <Container maxWidth="xl">
-            <div className={styles.testimonialHeader}>
-              <p>Trusted locally</p>
-              <h2>What clients notice after the clean.</h2>
-            </div>
-            <div className={styles.testimonialContainer}>
-              {testimonialData.slice(0, 3).map((item) => (
-                <figure className={styles.testimonial} key={item.name}>
-                  <div className={styles.rating} aria-label="Five star review">
-                    <span aria-hidden="true">★★★★★</span>
-                  </div>
-                  <blockquote>“{item.testimonial}”</blockquote>
-                  <figcaption>
-                    <span>{item.name}</span>
-                    <small>Luxury Cleaning client</small>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          </Container>
-        </section>
+        <TestimonialsSection
+          htmlId="testimonials"
+          reviews={getGoogleReviews(3)}
+          flushTop
+        />
 
         <section id="gallery-preview" className={styles.photoProofSection}>
           <Container maxWidth="xl">

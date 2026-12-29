@@ -69,7 +69,7 @@ export const pushQuoteSubmissionToGtm = async ({ formData, formName, formType })
     form_name: formName,
     form_type: formType,
     page_path: window.location.pathname,
-    service_type: formData.service || "Spring Cleaning",
+    service_type: formData.service || "Deep House Cleaning",
     service_frequency: formData.service_frequency || "Not selected",
     has_property_address: Boolean(formData.suburb?.trim()),
     has_message: Boolean(formData.message?.trim()),

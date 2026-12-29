@@ -6,9 +6,22 @@
     padding: 64px 0;
   }
 
+  &.flushTop {
+    padding-top: 0;
+    background: none;
+  }
+
   .header {
-    max-width: 700px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
     margin-bottom: 28px;
+  }
+
+  .heading {
+    max-width: 700px;
 
     p {
       margin: 0 0 12px;
@@ -29,6 +42,57 @@
     }
   }
 
+  .stars {
+    color: #fbbc04;
+    font-size: 1.1rem;
+    letter-spacing: 0.06rem;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .emptyStars {
+    color: rgba(23, 18, 10, 0.18);
+  }
+
+  .summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 20px;
+    border: 1px solid rgba(107, 75, 27, 0.12);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--light-on-surface);
+    text-decoration: none;
+
+    &:hover .count {
+      text-decoration: underline;
+    }
+  }
+
+  .summaryText {
+    display: grid;
+    gap: 5px;
+  }
+
+  .score {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    strong {
+      font-size: 1.2rem;
+      font-weight: 760;
+      line-height: 1;
+    }
+  }
+
+  .count {
+    color: var(--light-on-surface-variant);
+    font-size: 0.86rem;
+    font-weight: 500;
+  }
+
   .grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -37,51 +101,101 @@
     @media (max-width: 900px) {
       grid-template-columns: 1fr;
     }
+  }
+
+  .masonry {
+    columns: 3;
+    column-gap: 18px;
+
+    @media (max-width: 900px) {
+      columns: 1;
+    }
 
     .card {
-      min-height: 100%;
-      display: flex;
-      flex-direction: column;
+      break-inside: avoid;
+      margin-bottom: 18px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 26px;
+    border: 1px solid rgba(107, 75, 27, 0.12);
+    border-radius: 8px;
+    background: rgba(255, 250, 240, 0.72);
+    box-shadow: 0 18px 44px rgba(23, 18, 10, 0.06);
+
+    .rating {
+      margin-bottom: 16px;
+      line-height: 1;
+    }
+
+    blockquote {
       margin: 0;
-      padding: 26px;
-      border: 1px solid rgba(107, 75, 27, 0.12);
-      border-radius: 8px;
-      background: rgba(255, 250, 240, 0.72);
-      box-shadow: 0 18px 44px rgba(23, 18, 10, 0.06);
+      color: var(--light-on-surface);
+      font-size: clamp(1rem, 1.2vw, 1.06rem);
+      font-weight: 430;
+      line-height: 1.6;
+      white-space: pre-line; // keep the reviewer's own line breaks
+    }
 
-      .rating {
-        margin-bottom: 18px;
-        color: var(--light-primary);
-        font-size: 0.9rem;
-        letter-spacing: 0.11rem;
-        line-height: 1;
+    figcaption {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: auto;
+      padding-top: 24px;
+    }
+
+    .avatar {
+      flex: none;
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--light-primary);
+      color: #fff;
+      font-weight: 700;
+      object-fit: cover;
+    }
+
+    .author {
+      display: grid;
+      gap: 2px;
+      margin-right: auto;
+
+      small {
+        color: var(--light-on-surface-variant);
+        font-size: 0.82rem;
+        font-weight: 500;
       }
+    }
 
-      blockquote {
-        margin: 0;
-        color: var(--light-on-surface);
-        font-size: clamp(1.02rem, 1.3vw, 1.12rem);
-        font-weight: 430;
-        line-height: 1.62;
-      }
+    .name {
+      color: var(--light-on-surface);
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
 
-      figcaption {
-        display: grid;
-        gap: 3px;
-        margin-top: auto;
-        padding-top: 24px;
+    .source {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--light-on-surface-variant);
+      font-size: 0.82rem;
+      font-weight: 500;
+      text-decoration: none;
 
-        span {
-          color: var(--light-primary);
-          font-size: 0.96rem;
-          font-weight: 760;
-        }
-
-        small {
-          color: var(--light-on-surface-variant);
-          font-size: 0.82rem;
-          font-weight: 500;
-        }
+      &:hover {
+        text-decoration: underline;
       }
     }
   }

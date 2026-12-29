@@ -21,6 +21,7 @@ export default function HeroSection({
   trustItems = [],
   summary,
   graphic,
+  gallery, // four photos shown as a grid, used instead of `graphic`
 }) {
   const headline = headlineVariants?.[headlineVariant] || title;
 
@@ -80,7 +81,22 @@ export default function HeroSection({
           )}
         </div>
 
-        {graphic && (
+        {gallery?.length ? (
+          <div className={styles.photoGrid}>
+            {gallery.map((photo, index) => (
+              <div className={styles.photo} key={photo.src}>
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  fill
+                  priority={index === 2}
+                  sizes="(max-width: 1000px) 95vw, 50vw"
+                  style={{ objectPosition: photo.position }}
+                />
+              </div>
+            ))}
+          </div>
+        ) : graphic && (
           <div className={styles.mediaColumn}>
             <div className={styles.graphicFrame}>
               <Image

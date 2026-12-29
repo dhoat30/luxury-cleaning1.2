@@ -17,8 +17,8 @@ const hubspotFieldMap = {
   last_name: "lastname",
   phone: "phone",
   email: "email",
-  suburb: "suburb",
-  service: "service",
+  suburb: "address",
+  service: "service_required_",
   service_frequency: "service_frequency",
   property_type: "type_of_property",
   message: "message",
@@ -117,8 +117,12 @@ export default function SpringCleaningQuoteForm({
   phoneDisplay,
   phoneHref,
   googleApiKey,
+  // Form names/types are kept from the old "Spring Cleaning" name so existing
+  // analytics and email filters keep matching.
   formName = "Spring Cleaning Quote Form",
   formType = "spring_cleaning_quote",
+  // Sent when the form has no service dropdown of its own
+  defaultService = "Deep House Cleaning",
   promiseText = "Fixed price · free home visit",
 }) {
   const router = useRouter();
@@ -352,6 +356,8 @@ export default function SpringCleaningQuoteForm({
       .join("\n");
 
     const message = [
+      !fields.some((field) => field.name === "service") &&
+        `Service: ${defaultService}`,
       visibleFields
       .map((field) => `${field.label}: ${formData[field.name] || "Not provided"}`)
         .join("\n"),
@@ -368,6 +374,13 @@ export default function SpringCleaningQuoteForm({
         value: formData[field.name] || "",
       }));
 
+    if (!fields.some((field) => field.name === "service")) {
+      hubspotFormObject.push({
+        name: hubspotFieldMap.service,
+        value: defaultService,
+      });
+    }
+
     const payload = {
       email: formData.email || "mail@luxurycleaning.nz",
       formName,
@@ -375,6 +388,19 @@ export default function SpringCleaningQuoteForm({
       portalID: "47120588",
       hubspotFormID: "53928c0c-9a8f-4b57-8b19-91f0ecffd8ae",
       hubspotFormObject,
+      // Used for the confirmation email sent to the customer
+      confirmation: {
+        type: "quote",
+        details: {
+          service: defaultService, // replaced below if the form has a dropdown
+          ...Object.fromEntries(
+            visibleFields.map((field) => [
+              field.name === "suburb" ? "address" : field.name,
+              formData[field.name],
+            ])
+          ),
+        },
+      },
     };
 
     try {

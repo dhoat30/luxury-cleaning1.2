@@ -78,7 +78,7 @@ export default function QuotePhotoGrid({ images }) {
           className={styles.photoLightbox}
           role="dialog"
           aria-modal="true"
-          aria-label="Spring cleaning photo viewer"
+          aria-label="Cleaning photo viewer"
           onClick={controls.close}
         >
           <IconButton

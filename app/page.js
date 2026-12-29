@@ -24,7 +24,7 @@ export const metadata = {
   openGraph: {
     title: "Luxury Cleaning Tauranga | Premium Home Cleaning",
     description:
-      "Premium spring deep cleans and regular ongoing cleaning for Tauranga homes.",
+      "Premium deep house cleaning and regular ongoing cleaning for Tauranga homes.",
     url: "https://luxurycleaning.nz",
     siteName: "Luxury Cleaning",
     images: [
@@ -49,7 +49,7 @@ const homeSections = [
       C: "Cleaning, done with obsessive attention to detail.",
     },
     subhead:
-      "Boutique home cleaning for Tauranga and the Bay of Plenty — one fixed price, a completed checklist after every clean, and a money-back guarantee. Spring deep cleans and regular ongoing cleaning.",
+      "Boutique home cleaning for Tauranga and the Bay of Plenty — one fixed price, a completed checklist after every clean, and a money-back guarantee. Deep house cleaning and regular ongoing cleaning.",
     primary_cta: { label: "Get a Quote", url: "/get-a-quote" },
     secondary_cta: { label: "Explore our services", url: "#services" },
     trust_strip: [
@@ -67,21 +67,21 @@ const homeSections = [
     services: [
       {
         tag: "ONE-OFF",
-        title: "Spring & Deep Cleaning",
-        body: "A top-to-bottom seasonal reset — oven, grout, skirting boards, window tracks and every detail in between.",
+        title: "Deep House Cleaning",
+        body: "A one-off, top-to-bottom clean of your whole home, also known as a spring clean — oven, grout, skirting boards, window tracks and every detail in between.",
         points: [
           "Fixed price, no surprises",
           "Completed checklist",
           "Perfect before guests, after renovations, or at season's turn",
         ],
         cta: {
-          label: "Explore spring cleaning",
-          url: "/services/spring-cleaning",
+          label: "Explore deep house cleaning",
+          url: "/services/deep-house-cleaning",
         },
         image: {
           src: "/home/spring-cleaning.jpg",
           fallback: "/spring-cleaning/video-placeholder.jpg",
-          alt: "Spring deep cleaning in a Tauranga home",
+          alt: "Deep house cleaning in a Tauranga home",
         },
       },
       {

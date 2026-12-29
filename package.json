@@ -7,7 +7,8 @@
     "build": "next build",
     "postbuild": "next-sitemap",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "sync:reviews": "node scripts/sync-google-reviews.mjs"
   },
   "dependencies": {
     "@emotion/react": "^11.11.1",
@@ -18,6 +19,7 @@
     "@next/bundle-analyzer": "^16.2.9",
     "@next/third-parties": "^16.2.9",
     "axios": "^1.5.0",
+    "dotenv": "^18.0.10",
     "eslint": "^9.39.4",
     "eslint-config-next": "^16.2.9",
     "leaflet": "^1.9.4",

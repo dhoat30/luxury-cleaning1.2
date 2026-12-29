@@ -14,8 +14,8 @@ export const headerLinks = [
     },
     {
         id: 2,
-        label: "Spring Cleaning ",
-        url: "/services/spring-cleaning"
+        label: "Deep House Cleaning",
+        url: "/services/deep-house-cleaning"
     },
     {
         id: 3,

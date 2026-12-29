@@ -18,9 +18,9 @@ const quickLinks = [
     description: "Return to the main Luxury Cleaning website.",
   },
   {
-    href: "/services/spring-cleaning",
-    label: "Spring cleaning",
-    description: "See fixed-price deep cleaning for Tauranga homes.",
+    href: "/services/deep-house-cleaning",
+    label: "Deep house cleaning",
+    description: "One-off, top-to-bottom cleaning for Tauranga homes.",
   },
   {
     href: "/gallery",

@@ -76,6 +76,7 @@ export default function Layout({ sections = [] }) {
           trustItems={section.trust_items}
           summary={section.summary}
           graphic={section.graphic}
+          gallery={section.gallery}
         />
       );
     }
@@ -199,7 +200,7 @@ export default function Layout({ sections = [] }) {
           htmlId={htmlId}
           eyebrow={section.eyebrow}
           headline={section.headline}
-          testimonials={section.testimonials}
+          reviews={section.reviews}
         />
       );
     }

@@ -11,6 +11,14 @@ const nextConfig = {
         // Enables the styled-components SWC transform
         styledComponents: true
     },
+    async redirects() {
+        return [{
+            // Renamed service. Also covers /get-a-quote underneath it.
+            source: '/services/spring-cleaning/:path*',
+            destination: '/services/deep-house-cleaning/:path*',
+            permanent: true,
+        }];
+    },
     images: {
         qualities: [70, 75, 100],
         remotePatterns: [{

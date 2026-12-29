@@ -2,21 +2,23 @@ import Footer from "@/components/UI/Footer/Footer";
 import Header from "@/components/UI/Header/Header";
 import Layout from "@/components/UI/Layout/Layout";
 import ServiceAreaMap from "@/components/UI/ServiceAreaMap/ServiceAreaMap";
+import { getGoogleReviews } from "@/utlis/googleReviews";
+import { serviceComparison } from "@/utlis/serviceComparison";
 import { uspStripData } from "@/utlis/uspStripData";
 
 export const metadata = {
-  title: "Spring Cleaning Tauranga | Fixed-Price Deep Cleaning",
+  title: "Deep House Cleaning Tauranga | Fixed-Price Spring Clean",
   description:
-    "Book a meticulous spring cleaning service in Tauranga and the Bay of Plenty. Fixed-price quote, completed checklist, money-back guarantee, and fully insured local team.",
+    "One-off deep house cleaning in Tauranga and the Bay of Plenty. Your whole home, top to bottom, also known as a spring clean. Fixed price and money-back guarantee.",
   metadataBase: new URL("https://luxurycleaning.nz"),
   alternates: {
-    canonical: "https://luxurycleaning.nz/services/spring-cleaning",
+    canonical: "https://luxurycleaning.nz/services/deep-house-cleaning",
   },
   openGraph: {
-    title: "Spring Cleaning Tauranga | Fixed-Price Deep Cleaning",
+    title: "Deep House Cleaning Tauranga | Fixed-Price Spring Clean",
     description:
-      "A meticulous, top-to-bottom spring clean of your home with fixed pricing and a completed checklist.",
-    url: "https://luxurycleaning.nz/services/spring-cleaning",
+      "A one-off, top-to-bottom deep clean of your whole home with fixed pricing and a completed checklist.",
+    url: "https://luxurycleaning.nz/services/deep-house-cleaning",
     siteName: "Luxury Cleaning",
     images: [
       {
@@ -29,21 +31,21 @@ export const metadata = {
   },
 };
 
-const springCleaningSections = [
+const deepHouseCleaningSections = [
   {
     acf_fc_layout: "hero",
     eyebrow: "SERVING TAURANGA · MOUNT MAUNGANUI · PĀPĀMOA",
     headline_variant: "A",
     headline_variants: {
-      A: "<strong>Spring Cleaning</strong> in Tauranga — One Price, No Hidden Fees",
+      A: "<strong>Deep House Cleaning</strong> in Tauranga — One Price, No Hidden Fees",
       B: "The deep clean your home's been waiting for — without lifting a finger",
-      C: "Spring cleaning, fixed price, fully checklisted. No surprises.",
+      C: "Deep house cleaning, fixed price, fully checklisted. No surprises.",
     },
     subhead:
-      "A meticulous, top-to-bottom deep clean of your home — fixed price, no surprises, and a completed checklist so you can see exactly what's been done. Let us handle it while you reclaim your weekend.",
+      "Your whole home, cleaned top to bottom — not just the oven or the shower. It's a one-off deep clean, also known as a spring clean, with a fixed price and a completed checklist so you can see exactly what's been done.",
     primary_cta: {
       label: "Get My Fixed-Price Quote",
-      url: "/services/spring-cleaning/get-a-quote",
+      url: "/services/deep-house-cleaning/get-a-quote",
     },
     secondary_cta: {
       label: "Call 07 572 2255",
@@ -57,11 +59,30 @@ const springCleaningSections = [
     summary: {
       title: "A visible reset for every room, finished with a completed checklist.",
     },
-    graphic: {
-      src: "/spring-cleaning/hero.png",
-      alt: "Luxury spring cleaning service graphic",
-      priority: true,
-    },
+    // Order: top left, bottom left, tall right, wide bottom.
+    // `position` sets which part of the photo stays in view when cropped.
+    gallery: [
+      {
+        src: "/photos-2026/skirting boards.jpg",
+        alt: "Cleaner wiping skirting boards by hand",
+        position: "45% 50%",
+      },
+      {
+        src: "/photos-2026/Steam Cleaning .jpg",
+        alt: "Steam cleaning around a kitchen tap and sink",
+        position: "70% 50%",
+      },
+      {
+        src: "/photos-2026/window-sill-cleaning.jpg",
+        alt: "Cleaner wiping down a window sill",
+        position: "79% 50%",
+      },
+      {
+        src: "/photos-2026/pantry cleaning .jpg",
+        alt: "Cleaner wiping and tidying pantry shelves",
+        position: "50% 45%",
+      },
+    ],
   },
   uspStripData,
   {
@@ -69,6 +90,7 @@ const springCleaningSections = [
     placeholder_image: "/spring-cleaning/video-placeholder.jpg",
     youtube_id: "0fkTuoruqMs",
   },
+  serviceComparison,
    {
     acf_fc_layout: "problem_section",
     headline:
@@ -85,7 +107,7 @@ const springCleaningSections = [
       "A spotless home shouldn't come with surprise invoices, no-shows, or crossed fingers.<br><strong>No surprises. No guesswork. Just a clean you can see — guaranteed.</strong>",
     primary_cta: {
       label: "Get My Fixed-Price Quote",
-      url: "/services/spring-cleaning/get-a-quote",
+      url: "/services/deep-house-cleaning/get-a-quote",
     },
   },
   {
@@ -198,13 +220,14 @@ const springCleaningSections = [
     ],
     primary_cta: {
       label: "Get My Fixed-Price Quote",
-      url: "/services/spring-cleaning/get-a-quote",
+      url: "/services/deep-house-cleaning/get-a-quote",
     },
   },
   {
     acf_fc_layout: "testimonials",
     eyebrow: "Trusted locally",
     headline: "What clients notice after the clean.",
+    reviews: getGoogleReviews(6),
   },
   {
     acf_fc_layout: "guarantee_band",
@@ -237,17 +260,17 @@ const springCleaningSections = [
     reassurance: "No awkward conversations. No risk to you. Just a clean you can trust — or your money back.",
     primary_cta: {
       label: "Get My Fixed-Price Quote",
-      url: "/services/spring-cleaning/get-a-quote",
+      url: "/services/deep-house-cleaning/get-a-quote",
     },
   },
 ];
 
-export default function SpringCleaningRoute() {
+export default function DeepHouseCleaningRoute() {
   return (
     <>
       <Header />
       <main>
-        <Layout sections={springCleaningSections} />
+        <Layout sections={deepHouseCleaningSections} />
         <ServiceAreaMap/> 
       </main>
       <Footer showCTA={false} />

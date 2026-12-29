@@ -59,7 +59,7 @@ export const websiteEnquiryFieldsData = [
           required: false, 
         type: 'select', // or 'radio' for single selection
         options: [
-            { value: "Spring Cleaing (One-Off)", label: "Spring Cleaing (One-Off)" },
+            { value: "Spring Cleaing (One-Off)", label: "Deep House Cleaning (One-Off)" },
             { value: "Daily", label: "Daily" },
             { value: "Weekly", label: "Weekly" },
             { value: "Fortnightly", label: "Fortnightly" },

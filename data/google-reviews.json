@@ -1,0 +1,425 @@
+{
+  "updatedAt": "2026-12-29T03:54:15.053Z",
+  "placeId": "ChIJgWJ3XY3HYScR6wiL5JMUWHM",
+  "total": 12,
+  "reviews": [
+    {
+      "position": 1,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwd04zVkpWVXB4ZUZST1VsTkViRkJSTVdrdGRYYxAB!2m1!1s0x0:0x73581493e48b08eb!3m1!1s2@1:CAIQACodChtycF9oOlpwN3VJVUpxeFROUlNEbFBRMWktdXc%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "2 weeks ago",
+      "iso_date": "2026-12-14T09:30:12Z",
+      "iso_date_of_last_edit": "2026-12-14T09:30:12Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwd04zVkpWVXB4ZUZST1VsTkViRkJSTVdrdGRYYxAB",
+      "user": {
+        "name": "Tracy Parker",
+        "link": "https://www.google.com/maps/contrib/102709205669558139576/reviews?hl=en-US",
+        "contributor_id": "102709205669558139576",
+        "thumbnail": "/reviews/avatars/tracy-parker-f53c8f42ef46.jpg",
+        "reviews": 6,
+        "photos": 0,
+        "thumbnail_remote": "https://lh3.googleusercontent.com/a/ACg8ocKiezFCB9TSrdi3Ai9biLGKq5DccZ51wPOAx6QTbq4RD1vJrw=s64-c-rp-mo-br100"
+      },
+      "snippet": "Fantastic service and an equally fantastic result! They were incredibly accommodating, fitting us in with just a week's notice. You could smell how fresh and clean everything was as soon as you walked up to the house! The oven was absolutely exceptional – like new. Highly recommend!",
+      "extracted_snippet": {
+        "original": "Fantastic service and an equally fantastic result! They were incredibly accommodating, fitting us in with just a week's notice. You could smell how fresh and clean everything was as soon as you walked up to the house! The oven was absolutely exceptional – like new. Highly recommend!"
+      },
+      "details": {
+        "price": "NZ$500–600",
+        "services": "Service not listed",
+        "quote_wait_time": "Within 24 hours"
+      },
+      "likes": 0,
+      "response": {
+        "date": "4 minutes ago",
+        "iso_date_of_last_edit": "2026-12-29T03:49:58Z",
+        "snippet": "Hi Tracy, thanks so much for this. Glad we could squeeze you in on a week's notice. Ovens can be hard work, so it's great to hear yours came up like new. Thanks for recommending us, and give us a shout next time you need a hand.",
+        "extracted_snippet": {
+          "original": "Hi Tracy, thanks so much for this. Glad we could squeeze you in on a week's notice. Ovens can be hard work, so it's great to hear yours came up like new. Thanks for recommending us, and give us a shout next time you need a hand."
+        }
+      }
+    },
+    {
+      "position": 2,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKTWRFMHdhR2M0WlVkWVkzRXhlSGh0YUVGS1lYYxAB!2m1!1s0x0:0x73581493e48b08eb!3m1!1s2@1:CAIQACodChtycF9oOkJMdE0waGc4ZUdYY3ExeHhtaEFKYXc%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "a week ago",
+      "iso_date": "2026-12-20T19:29:12Z",
+      "iso_date_of_last_edit": "2026-12-20T19:29:12Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKTWRFMHdhR2M0WlVkWVkzRXhlSGh0YUVGS1lYYxAB",
+      "user": {
+        "name": "Liz Coster",
+        "link": "https://www.google.com/maps/contrib/109188246106996430694/reviews?hl=en-US",
+        "contributor_id": "109188246106996430694",
+        "thumbnail": "/reviews/avatars/liz-coster-e568c2cba6b5.jpg",
+        "reviews": 8,
+        "photos": 0,
+        "thumbnail_remote": "https://lh3.googleusercontent.com/a/ACg8ocK_SSOIrLjZSKTS9JM013KLzleJDwH-BWEjS4GrPXt0K8oSZA=s64-c-rp-mo-br100"
+      },
+      "snippet": "Excellent communication and service. I had a spring clean service with some added extras. Great job and would recommend.",
+      "extracted_snippet": {
+        "original": "Excellent communication and service. I had a spring clean service with some added extras. Great job and would recommend."
+      },
+      "details": {
+        "price_assessment": "Great price",
+        "price": "NZ$700–800",
+        "services": "Standard cleaning",
+        "quote_wait_time": "Within 24 hours"
+      },
+      "likes": 0,
+      "response": {
+        "date": "4 minutes ago",
+        "iso_date_of_last_edit": "2026-12-29T03:49:11Z",
+        "snippet": "Hi Liz,\n\nThank you for the five stars and the recommendation! We're delighted you were happy with your spring clean and the added extras, and it's great to hear our communication hit the mark too. We'd love to help you again whenever you need us.",
+        "extracted_snippet": {
+          "original": "Hi Liz,\n\nThank you for the five stars and the recommendation! We're delighted you were happy with your spring clean and the added extras, and it's great to hear our communication hit the mark too. We'd love to help you again whenever you need us."
+        }
+      }
+    },
+    {
+      "position": 3,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21Gdk9GOTVUMkp5YVZock1qZEJkMVJCZFhObVJGRRAB!2m1!1s0x0:0x73581493e48b08eb!3m1!1s2@1:CAIQACodChtycF9oOmFvOF95T2JyaVhrMjdBd1RBdXNmRFE%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "5 days ago",
+      "iso_date": "2026-12-23T23:40:12Z",
+      "iso_date_of_last_edit": "2026-12-23T23:40:12Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Gdk9GOTVUMkp5YVZock1qZEJkMVJCZFhObVJGRRAB",
+      "user": {
+        "name": "Pip Cleaver",
+        "link": "https://www.google.com/maps/contrib/110922106209026651774/reviews?hl=en-US",
+        "contributor_id": "110922106209026651774",
+        "thumbnail": "/reviews/avatars/pip-cleaver-24cfe021feb3.jpg",
+        "reviews": 1,
+        "photos": 0,
+        "thumbnail_remote": "https://lh3.googleusercontent.com/a/ACg8ocK1_JgqecclqZSiEN0KJ5Nmedo5cDLlKLy5LqZtY-ZOh2QriQ=s64-c-rp-mo-br100"
+      },
+      "snippet": "Amazing cleaners and the Owner was such a help and so professional - outstanding  experience\nKind Regards\nPip Cleaver",
+      "extracted_snippet": {
+        "original": "Amazing cleaners and the Owner was such a help and so professional - outstanding  experience\nKind Regards\nPip Cleaver"
+      },
+      "details": {
+        "price_assessment": "Great price",
+        "price": "NZ$600–700",
+        "services": "Standard cleaning",
+        "quote_wait_time": "Within 24 hours"
+      },
+      "likes": 0,
+      "response": {
+        "date": "5 minutes ago",
+        "iso_date_of_last_edit": "2026-12-29T03:48:31Z",
+        "snippet": "Hi Pip,\n\nThank you so much for the five stars and your kind words! I'm really pleased you had an outstanding experience, and I'll be sure to pass your feedback on to our cleaners. It was a pleasure helping you, and we'd love to look after you again.",
+        "extracted_snippet": {
+          "original": "Hi Pip,\n\nThank you so much for the five stars and your kind words! I'm really pleased you had an outstanding experience, and I'll be sure to pass your feedback on to our cleaners. It was a pleasure helping you, and we'd love to look after you again."
+        }
+      }
+    },
+    {
+      "position": 4,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xsQ2JXZFNkbk54Um05M1prRjNSVlpzU1ZCVGFuYxAB!2m1!1s0x0:0x73581493e48b08eb!3m1!1s2@1:CAIQACodChtycF9oOllCbWdSdnNxRm93ZkF3RVZsSVBTanc%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "4 months ago",
+      "iso_date": "2026-08-21T07:13:36Z",
+      "iso_date_of_last_edit": "2026-08-21T07:13:36Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsQ2JXZFNkbk54Um05M1prRjNSVlpzU1ZCVGFuYxAB",
+      "user": {
+        "name": "Sara",
+        "link": "https://www.google.com/maps/contrib/100858205843033947028/reviews?hl=en-US",
+        "contributor_id": "100858205843033947028",
+        "thumbnail": "/reviews/avatars/sara-8f6fbf0dda91.jpg",
+        "reviews": 5,
+        "photos": 0,
+        "thumbnail_remote": "https://lh3.googleusercontent.com/a-/ALV-UjW6C48NJ5umoNjaMB3FnJ-jaKGcf7w5H5Jv57_ReyzUP6EfM3E=s64-c-rp-mo-br100"
+      },
+      "snippet": "The best clean my house has ever had - highly recommend the team and can’t wait to get them back on a regular basis.\nEvery corner was cleaned with very high attention to detail.\nThank you team 😊",
+      "extracted_snippet": {
+        "original": "The best clean my house has ever had - highly recommend the team and can’t wait to get them back on a regular basis.\nEvery corner was cleaned with very high attention to detail.\nThank you team 😊"
+      },
+      "likes": 0,
+      "response": {
+        "date": "4 months ago",
+        "iso_date_of_last_edit": "2026-08-22T06:20:04Z",
+        "snippet": "Thank you so much for the amazing review! We're so glad your home got the best clean it's ever had, and we can't wait to have you as a regular. Thank you! 😊",
+        "extracted_snippet": {
+          "original": "Thank you so much for the amazing review! We're so glad your home got the best clean it's ever had, and we can't wait to have you as a regular. Thank you! 😊"
+        }
+      }
+    },
+    {
+      "position": 5,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25Sdk1EZDRZMmRFVmxwaFJpMTZkSFkwWDFkT04yYxAB!2m1!1s0x0:0x73581493e48b08eb!3m1!1s2@1:CAIQACodChtycF9oOnRvMDd4Y2dEVlphRi16dHY0X1dON2c%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "3 months ago",
+      "iso_date": "2026-09-14T20:43:00Z",
+      "iso_date_of_last_edit": "2026-09-14T20:43:00Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Sdk1EZDRZMmRFVmxwaFJpMTZkSFkwWDFkT04yYxAB",
+      "user": {
+        "name": "Clarissa van Emmenes",
+        "link": "https://www.google.com/maps/contrib/114947608564316654068/reviews?hl=en-US",
+        "contributor_id": "114947608564316654068",
+        "thumbnail": "/reviews/avatars/clarissa-van-emmenes-a5a67bad9247.jpg",
+        "reviews": 1,
+        "photos": 0,
+        "thumbnail_remote": "https://lh3.googleusercontent.com/a/ACg8ocLp5DfqJTy0M8pgn_1ERVFcMB96Ul5vRmQugnf5-8hONCh-ww=s64-c-rp-mo-br100"
+      },
+      "snippet": "Wow what an amazing experience from start to end. So friendly and the cleaning was too notch, I lived walking into my home. Will definitely use them regularly.",
+      "extracted_snippet": {
+        "original": "Wow what an amazing experience from start to end. So friendly and the cleaning was too notch, I lived walking into my home. Will definitely use them regularly."
+      },
+      "details": {
+        "price_assessment": "Reasonable price",
+        "services": "Standard cleaning"
+      },
+      "likes": 0,
+      "response": {
+        "date": "3 months ago",
+        "iso_date_of_last_edit": "2026-09-18T01:41:01Z",
+        "snippet": "Wow, thank you so much for this lovely review! We're so glad you loved walking into your freshly cleaned home.",
+        "extracted_snippet": {
+          "original": "Wow, thank you so much for this lovely review! We're so glad you loved walking into your freshly cleaned home."
+        }
+      }
+    },
+    {
+      "position": 6,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21JNFpIQTFZM1JTY0VWalpHeHlTM1JhYzBWNlNIYxAB!2m1!1s0x0:0x73581493e48b08eb!3m1!1s2@1:CAIQACodChtycF9oOmI4ZHA1Y3RScEVjZGxyS3Rac0V6SHc%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "3 weeks ago",
+      "iso_date": "2026-12-01T20:05:29Z",
+      "iso_date_of_last_edit": "2026-12-01T20:05:29Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21JNFpIQTFZM1JTY0VWalpHeHlTM1JhYzBWNlNIYxAB",
+      "user": {
+        "name": "Glenn Wilson",
+        "link": "https://www.google.com/maps/contrib/107548161528673103888/reviews?hl=en-US",
+        "contributor_id": "107548161528673103888",
+        "thumbnail": "/reviews/avatars/glenn-wilson-24cf6e63fa9d.jpg",
+        "reviews": 6,
+        "photos": 0,
+        "thumbnail_remote": "https://lh3.googleusercontent.com/a/ACg8ocKoW_imCgUZQ3Vekwyj0WKxEYSZ6oBPLX_Df7ZEmnz_mLy-kg=s64-c-rp-mo-br100"
+      },
+      "snippet": "Highly recommend Luxury Cleaning. The ladies were on time, professional, happy and friendly. They worked very well and did a fantastic job",
+      "extracted_snippet": {
+        "original": "Highly recommend Luxury Cleaning. The ladies were on time, professional, happy and friendly. They worked very well and did a fantastic job"
+      },
+      "details": {
+        "price_assessment": "Reasonable price",
+        "price": "NZ$500–600",
+        "services": "General housekeeping",
+        "quote_wait_time": "Within 24 hours"
+      },
+      "likes": 0,
+      "response": {
+        "date": "3 minutes ago",
+        "iso_date_of_last_edit": "2026-12-29T03:50:55Z",
+        "snippet": "Hi Glenn, thank you so much for the fantastic review! We're thrilled to hear the team arrived on time and did such a wonderful job for you. We'd love to help out again anytime!",
+        "extracted_snippet": {
+          "original": "Hi Glenn, thank you so much for the fantastic review! We're thrilled to hear the team arrived on time and did such a wonderful job for you. We'd love to help out again anytime!"
+        }
+      }
+    },
+    {
+      "position": 7,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CWU1qSXhaRWQwU25adE0xTlJUa1I2UW10RFpVRRAB!2m1!1s0x0:0x73581493e48b08eb!3m1!1s2@1:CAIQACodChtycF9oOnBYMjIxZEd0SnZtM1NRTkR6QmtDZUE%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "3 months ago",
+      "iso_date": "2026-09-02T01:07:06Z",
+      "iso_date_of_last_edit": "2026-09-02T01:07:06Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CWU1qSXhaRWQwU25adE0xTlJUa1I2UW10RFpVRRAB",
+      "user": {
+        "name": "Taylor McClure",
+        "link": "https://www.google.com/maps/contrib/110618115749239123134/reviews?hl=en-US",
+        "contributor_id": "110618115749239123134",
+        "thumbnail": "/reviews/avatars/taylor-mcclure-33cf198a8100.jpg",
+        "reviews": 4,
+        "photos": 1,
+        "thumbnail_remote": "https://lh3.googleusercontent.com/a-/ALV-UjXCQ8PRAPVuO4s1eA8GEHylr5FwGGsowFggv7MG6876g-jwg0w=s64-c-rp-mo-br100"
+      },
+      "snippet": "These ladies do an absolute wonderful job. They exceeded my already high expectations and I have become a repeat customer. Also super reasonably priced. Definitely worth the indulgence.",
+      "extracted_snippet": {
+        "original": "These ladies do an absolute wonderful job. They exceeded my already high expectations and I have become a repeat customer. Also super reasonably priced. Definitely worth the indulgence."
+      },
+      "details": {
+        "price_assessment": "Great price",
+        "price": "NZ$1–100",
+        "services": "Standard cleaning"
+      },
+      "likes": 0,
+      "response": {
+        "date": "3 months ago",
+        "iso_date_of_last_edit": "2026-09-05T20:58:23Z",
+        "snippet": "Thank you so much for the lovely review! We’re thrilled to hear we exceeded your expectations and really appreciate your continued support.",
+        "extracted_snippet": {
+          "original": "Thank you so much for the lovely review! We’re thrilled to hear we exceeded your expectations and really appreciate your continued support."
+        }
+      }
+    },
+    {
+      "position": 8,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25GRVMwRkJRbXBQY1ZnelZYWk1TWFUzUjJsaGFFRRAB!2m1!1s0x0:0x73581493e48b08eb!3m1!1s2@1:CAIQACodChtycF9oOnFES0FBQmpPcVgzVXZMSXU3R2lhaEE%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "4 months ago",
+      "iso_date": "2026-08-20T21:37:03Z",
+      "iso_date_of_last_edit": "2026-08-20T21:37:03Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GRVMwRkJRbXBQY1ZnelZYWk1TWFUzUjJsaGFFRRAB",
+      "user": {
+        "name": "Denise Simons",
+        "link": "https://www.google.com/maps/contrib/103397839217583790908/reviews?hl=en-US",
+        "contributor_id": "103397839217583790908",
+        "thumbnail": "/reviews/avatars/denise-simons-c6eaae781a2a.jpg",
+        "reviews": 7,
+        "photos": 1,
+        "thumbnail_remote": "https://lh3.googleusercontent.com/a-/ALV-UjULmryhnCbbIedpdOwzORCTMFFWOGqJYUSLdJCoQoIsdXa60E4E=s64-c-rp-mo-br100"
+      },
+      "snippet": "Awesome clean, easy to communicate with and I loved that they checked in afterward to ensure the work was done to the standards I had asked for.",
+      "extracted_snippet": {
+        "original": "Awesome clean, easy to communicate with and I loved that they checked in afterward to ensure the work was done to the standards I had asked for."
+      },
+      "likes": 0,
+      "response": {
+        "date": "4 months ago",
+        "iso_date_of_last_edit": "2026-08-22T06:19:34Z",
+        "snippet": "Thank you so much for your wonderful review! We're delighted to hear you were happy with the clean and that our follow-up hit the mark. It was a pleasure working with you, and we look forward to helping again soon.",
+        "extracted_snippet": {
+          "original": "Thank you so much for your wonderful review! We're delighted to hear you were happy with the clean and that our follow-up hit the mark. It was a pleasure working with you, and we look forward to helping again soon."
+        }
+      }
+    },
+    {
+      "position": 9,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOZlRteFhTR0l0VEVwUE1ITm1TREF5VGpGdFJrRRAB!2m1!1s0x0:0x73581493e48b08eb!3m1!1s2@1:CAIQACodChtycF9oOjNfTmxXSGItTEpPMHNmSDAyTjFtRkE%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "2 months ago",
+      "iso_date": "2026-10-19T19:24:23Z",
+      "iso_date_of_last_edit": "2026-10-19T19:24:23Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOZlRteFhTR0l0VEVwUE1ITm1TREF5VGpGdFJrRRAB",
+      "user": {
+        "name": "Tanya Loots",
+        "link": "https://www.google.com/maps/contrib/106259578668433922949/reviews?hl=en-US",
+        "contributor_id": "106259578668433922949",
+        "thumbnail": "/reviews/avatars/tanya-loots-a60c1a909734.jpg",
+        "reviews": 4,
+        "photos": 0,
+        "thumbnail_remote": "https://lh3.googleusercontent.com/a-/ALV-UjUY7AheJJUUQdZSYA8B82egIqrj1zWoRvZ9-ZlyxkboSXNtAeE=s64-c-rp-mo-br100"
+      },
+      "snippet": "The Luxury Cleaning team responded promptly to our quote request and completed the clean within a tight timeframe. Communication was great throughout, and we really appreciated them fitting us in at short notice. A pleasure to deal with - thank you!",
+      "extracted_snippet": {
+        "original": "The Luxury Cleaning team responded promptly to our quote request and completed the clean within a tight timeframe. Communication was great throughout, and we really appreciated them fitting us in at short notice. A pleasure to deal with - thank you!"
+      },
+      "likes": 0,
+      "response": {
+        "date": "3 minutes ago",
+        "iso_date_of_last_edit": "2026-12-29T03:51:09Z",
+        "snippet": "Hi Tanya, thanks so much for the five stars! We're really glad we could fit you in at short notice and get everything sorted within your timeframe. It was a pleasure working with you, and we'd love to help again next time you need a hand.",
+        "extracted_snippet": {
+          "original": "Hi Tanya, thanks so much for the five stars! We're really glad we could fit you in at short notice and get everything sorted within your timeframe. It was a pleasure working with you, and we'd love to help again next time you need a hand."
+        }
+      }
+    },
+    {
+      "position": 10,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tvMVEyWlJVMFZGWkhSV1drVklTVVJWUmpoV1FtYxAB!2m1!1s0x0:0x73581493e48b08eb!3m1!1s2@1:CAIQACodChtycF9oOko1Q2ZRU0VFZHRWWkVISURVRjhWQmc%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "4 months ago",
+      "iso_date": "2026-08-21T20:16:26Z",
+      "iso_date_of_last_edit": "2026-08-21T20:16:26Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tvMVEyWlJVMFZGWkhSV1drVklTVVJWUmpoV1FtYxAB",
+      "user": {
+        "name": "Jackie Marevich",
+        "link": "https://www.google.com/maps/contrib/118342989138651641135/reviews?hl=en-US",
+        "contributor_id": "118342989138651641135",
+        "thumbnail": "/reviews/avatars/jackie-marevich-d06046a303a8.jpg",
+        "local_guide": true,
+        "reviews": 28,
+        "photos": 0,
+        "thumbnail_remote": "https://lh3.googleusercontent.com/a/ACg8ocL2NCQmGZmUSZ3Ubzg9ekj_d_X-HfKEBS79cthDMGsVBMIfZg=s64-c-rp-mo-ba12-br100"
+      },
+      "snippet": "Always a great clean with a friendly smile. Great work!",
+      "extracted_snippet": {
+        "original": "Always a great clean with a friendly smile. Great work!"
+      },
+      "likes": 0,
+      "response": {
+        "date": "4 months ago",
+        "iso_date_of_last_edit": "2026-08-22T06:20:28Z",
+        "snippet": "Thank you so much! We love hearing that — a great clean and a friendly smile is exactly what we aim for every time. Thanks for your continued support!",
+        "extracted_snippet": {
+          "original": "Thank you so much! We love hearing that — a great clean and a friendly smile is exactly what we aim for every time. Thanks for your continued support!"
+        }
+      }
+    },
+    {
+      "position": 1,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2kxVU5FRlRMVE5QYkY5clYwNVNOSFpXZVRKQ1dsRRAB!2m1!1s0x0:0x73581493e48b08eb!3m1!1s2@1:CAIQACodChtycF9oOi1UNEFTLTNPbF9rV05SNHZWeTJCWlE%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "2 weeks ago",
+      "iso_date": "2026-12-11T02:30:48Z",
+      "iso_date_of_last_edit": "2026-12-11T02:30:48Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxVU5FRlRMVE5QYkY5clYwNVNOSFpXZVRKQ1dsRRAB",
+      "user": {
+        "name": "Janet Peters",
+        "link": "https://www.google.com/maps/contrib/114415536133578964256/reviews?hl=en-US",
+        "contributor_id": "114415536133578964256",
+        "thumbnail": "/reviews/avatars/janet-peters-da09378dd4cd.jpg",
+        "reviews": 21,
+        "photos": 0,
+        "thumbnail_remote": "https://lh3.googleusercontent.com/a/ACg8ocJn74iPl6BL-D4u-cy4CEbKBg-T9f2fbFldu46iZQHWeok24A=s64-c-rp-mo-br100"
+      },
+      "snippet": "10/10 Many thanks Janet.❤",
+      "extracted_snippet": {
+        "original": "10/10 Many thanks Janet.❤"
+      },
+      "likes": 0,
+      "response": {
+        "date": "3 minutes ago",
+        "iso_date_of_last_edit": "2026-12-29T03:50:34Z",
+        "snippet": "Thanks Janet, we'll happily take a 10/10! Really glad you were happy, and we hope to see you again.",
+        "extracted_snippet": {
+          "original": "Thanks Janet, we'll happily take a 10/10! Really glad you were happy, and we hope to see you again."
+        }
+      }
+    },
+    {
+      "position": 2,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WaWExZDZlRlZHYVZrdGFtaEZhMjVTUkVGSFRsRRAB!2m1!1s0x0:0x73581493e48b08eb!3m1!1s2@1:CAIQACodChtycF9oOnVia1d6eFVGaVktamhFa25SREFHTlE%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "2 weeks ago",
+      "iso_date": "2026-12-08T08:24:54Z",
+      "iso_date_of_last_edit": "2026-12-08T08:24:54Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WaWExZDZlRlZHYVZrdGFtaEZhMjVTUkVGSFRsRRAB",
+      "user": {
+        "name": "Paulo Imaizumi",
+        "link": "https://www.google.com/maps/contrib/102494009656068399550/reviews?hl=en-US",
+        "contributor_id": "102494009656068399550",
+        "thumbnail": "/reviews/avatars/paulo-imaizumi-568165610233.jpg",
+        "reviews": 0,
+        "photos": 0,
+        "thumbnail_remote": "https://lh3.googleusercontent.com/a-/ALV-UjUu5FSTvxFzWaFJ0K4hkVvUHdt3VMnages1eC4Lcd418D5YD5C5=s64-c-rp-mo-br100"
+      },
+      "details": {
+        "price": "NZ$300–400",
+        "services": "Service not listed",
+        "quote_wait_time": "Within 24 hours"
+      },
+      "likes": 0,
+      "response": {
+        "date": "3 minutes ago",
+        "iso_date_of_last_edit": "2026-12-29T03:50:43Z",
+        "snippet": "Thank you so much for the five-star rating!",
+        "extracted_snippet": {
+          "original": "Thank you so much for the five-star rating!"
+        }
+      }
+    }
+  ]
+}

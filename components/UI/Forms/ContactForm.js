@@ -94,7 +94,17 @@ export default function ContactForm({ className, formName = "Contact Form" }) {
                     name: "message",
                     value: formData.message
                 }
-            ]
+            ],
+            // Used for the confirmation email sent to the customer
+            confirmation: {
+                type: "contact",
+                details: {
+                    first_name: formData.firstname,
+                    email: formData.email,
+                    phone: formData.phone,
+                    message: formData.message
+                }
+            }
         }
 
         setIsLoading(true)
