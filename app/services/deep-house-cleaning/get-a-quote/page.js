@@ -5,6 +5,7 @@ import CheckCircleOutlineIcon from "@mui/icons-material/CheckCircleOutline";
 import Container from "@mui/material/Container";
 import { getGalleryImages } from "@/utlis/galleryImages";
 import { getGoogleReviews } from "@/utlis/googleReviews";
+import QuoteActions from "./QuoteActions";
 import QuotePhotoGrid from "./QuotePhotoGrid";
 import SpringCleaningQuoteForm from "./SpringCleaningQuoteForm";
 import styles from "./SpringCleaningQuotePage.module.scss";
@@ -109,6 +110,7 @@ export default function DeepHouseCleaningQuotePage() {
                 <p className={styles.eyebrow}>{quoteContent.eyebrow}</p>
                 <h1 dangerouslySetInnerHTML={{ __html: quoteContent.headline }} />
                 <p className={styles.lede}>{quoteContent.subhead}</p>
+                <QuoteActions phoneDisplay={phoneDisplay} phoneHref={phoneHref} />
 
 
                 {!!quoteContent.trust_items?.length && (
@@ -146,7 +148,7 @@ export default function DeepHouseCleaningQuotePage() {
             )}
 
             {quoteForm && (
-              <div className={styles.formCard}>
+              <div id="quote-form" className={styles.formCard}>
                 <SpringCleaningQuoteForm
                   title={quoteForm.title}
                   subtitle={quoteForm.subtitle}

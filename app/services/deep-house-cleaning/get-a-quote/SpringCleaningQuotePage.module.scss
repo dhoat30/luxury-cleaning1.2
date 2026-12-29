@@ -66,6 +66,23 @@
         line-height: 1.7;
       }
 
+      .mobileActions {
+        display: none;
+
+        @media (max-width: 1000px) {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 12px;
+          margin-top: 28px;
+        }
+
+        @media (max-width: 620px) {
+          > a {
+            flex: 1 1 100%;
+          }
+        }
+      }
+
       .nextSteps {
         max-width: 700px;
         margin-top: 34px;
@@ -176,6 +193,7 @@
     }
 
     .formCard {
+      scroll-margin-top: 96px; // clears the sticky header
       border: 1px solid rgba(23, 18, 10, 0.1);
       border-radius: 8px;
       background: #ffffff;
