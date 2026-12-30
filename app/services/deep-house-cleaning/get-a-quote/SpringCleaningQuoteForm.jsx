@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
+import { useMemo, useRef, useState, useSyncExternalStore } from "react";
 import Alert from "@mui/material/Alert";
 import Autocomplete from "@mui/material/Autocomplete";
 import Button from "@mui/material/Button";
@@ -23,6 +23,8 @@ const hubspotFieldMap = {
   property_type: "type_of_property",
   message: "message",
 };
+
+const subscribeToNothing = () => () => {};
 
 const initialValueForField = (field) => "";
 
@@ -134,7 +136,29 @@ export default function SpringCleaningQuoteForm({
       }, {}),
     [fields]
   );
-  const [formData, setFormData] = useState(initialFormData);
+  // Links from /packages preselect these fields, e.g.
+  // /get-a-quote?service=Regular+Cleaning&frequency=Weekly
+  const search = useSyncExternalStore(
+    subscribeToNothing,
+    () => window.location.search,
+    () => ""
+  );
+  const preselected = useMemo(() => {
+    const params = new URLSearchParams(search);
+
+    return Object.fromEntries(
+      [
+        ["service", params.get("service")],
+        ["service_frequency", params.get("frequency")],
+        ["package", params.get("package")],
+      ].filter(([name, value]) =>
+        fields.find((field) => field.name === name)?.options?.includes(value)
+      )
+    );
+  }, [fields, search]);
+  // Only what the visitor has changed, so it always wins over the preselection
+  const [edits, setFormData] = useState({});
+  const formData = { ...initialFormData, ...preselected, ...edits };
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState("idle");
   const [addressPredictions, setAddressPredictions] = useState([]);
@@ -453,6 +477,7 @@ export default function SpringCleaningQuoteForm({
             "suburb",
             "service",
             "service_frequency",
+            "package",
             "property_type",
             "message",
           ].includes(field.name);

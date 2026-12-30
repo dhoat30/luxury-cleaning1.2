@@ -5,6 +5,7 @@ import CheckCircleOutlineIcon from "@mui/icons-material/CheckCircleOutline";
 import Container from "@mui/material/Container";
 import { getGalleryImages } from "@/utlis/galleryImages";
 import { getGoogleReviews } from "@/utlis/googleReviews";
+import { deepPackages } from "@/utlis/packagesData";
 import QuoteActions from "./QuoteActions";
 import QuotePhotoGrid from "./QuotePhotoGrid";
 import SpringCleaningQuoteForm from "./SpringCleaningQuoteForm";
@@ -67,6 +68,14 @@ const quotePageSections = [
     title: "Request your quote",
     subtitle: "We'll get back to you personally — usually within a few hours.",
     fields: [
+      {
+        name: "package",
+        label: "Package",
+        type: "select",
+        required: false,
+        placeholder: "Not sure yet",
+        options: deepPackages.map((item) => item.title),
+      },
       { name: "first_name", label: "First name", type: "text", required: true },
       { name: "last_name", label: "Last name", type: "text", required: true },
       { name: "email", label: "Email", type: "email", required: true },

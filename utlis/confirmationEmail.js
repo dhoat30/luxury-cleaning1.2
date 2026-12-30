@@ -6,6 +6,7 @@
 const FIELDS = [
   ["service", "Service", 60],
   ["service_frequency", "How often", 40],
+  ["package", "Package", 40],
   ["first_name", "First name", 40],
   ["last_name", "Last name", 40],
   ["email", "Email", 254],

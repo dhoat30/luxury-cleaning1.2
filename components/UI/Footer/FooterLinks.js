@@ -11,6 +11,11 @@ export const footerLinks = [
     },
  
     {
+        id: 8,
+        label: "Packages",
+        url: "/packages"
+    },
+    {
         id: 7,
         label: "About Us",
         url: "/about-us"

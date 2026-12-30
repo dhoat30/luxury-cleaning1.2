@@ -213,7 +213,7 @@ const regularCleaningSections = [
         body: "Need us occasionally? Book an on-call clean whenever it is required, subject to team availability.",
       },
     ],
-    note: "Every regular clean covers kitchens, bathrooms, living areas and bedrooms — dusted, wiped, vacuumed and mopped, top to bottom. Add extras like interior windows or inside the oven any time.",
+    note: "Every regular clean covers kitchens, bathrooms, living areas and bedrooms — dusted, wiped, vacuumed and mopped, top to bottom. Add extras like interior windows or deep oven cleaning any time.",
   },
   serviceComparison,
   {

@@ -18,6 +18,11 @@ export const headerLinks = [
         url: "/services/deep-house-cleaning"
     },
     {
+        id: 8,
+        label: "Packages",
+        url: "/packages"
+    },
+    {
         id: 3,
         label: "Gallery",
         url: "/gallery"
